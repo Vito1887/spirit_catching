@@ -1,0 +1,117 @@
+.card {
+  border: 1px solid var(--color-panel-border);
+  border-radius: 18px;
+  background: linear-gradient(145deg, #0f1324, #0c0f1a);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+}
+
+.cardCaptured {
+  border-color: rgba(68, 215, 182, 0.6);
+  opacity: 0.75;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(108, 99, 255, 0.6);
+  box-shadow: 0 25px 45px rgba(14, 18, 40, 0.6);
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.label {
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.75rem;
+  color: var(--color-text-secondary);
+}
+
+.title {
+  margin: 4px 0 0;
+  font-size: 1.4rem;
+}
+
+.threatBadge {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+}
+
+.levelLow {
+  color: var(--color-success);
+  border-color: rgba(68, 215, 182, 0.5);
+  background: rgba(68, 215, 182, 0.08);
+}
+
+.levelElevated {
+  color: var(--color-warning);
+  border-color: rgba(244, 162, 89, 0.5);
+  background: rgba(244, 162, 89, 0.08);
+}
+
+.levelHigh {
+  color: #ffda6b;
+  border-color: rgba(255, 218, 107, 0.5);
+  background: rgba(255, 218, 107, 0.08);
+}
+
+.levelCritical {
+  color: var(--color-danger);
+  border-color: rgba(255, 85, 115, 0.5);
+  background: rgba(255, 85, 115, 0.1);
+}
+
+.meta {
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  font-size: 0.95rem;
+}
+
+.meta dt {
+  color: var(--color-text-secondary);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.meta dd {
+  margin: 4px 0 0;
+  font-size: 1rem;
+}
+
+.status {
+  font-weight: 600;
+}
+
+.captureButton {
+  margin-top: 8px;
+  border: none;
+  border-radius: 12px;
+  padding: 12px 18px;
+  background: linear-gradient(135deg, var(--color-accent), #8a7bff);
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.captureButton:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+  transform: none;
+}

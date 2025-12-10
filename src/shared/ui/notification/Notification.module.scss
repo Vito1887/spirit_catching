@@ -1,0 +1,38 @@
+.notification {
+  padding: 12px 16px;
+  border-radius: 12px;
+  border: 1px solid transparent;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.info {
+  background: rgba(108, 99, 255, 0.1);
+  border-color: rgba(108, 99, 255, 0.4);
+  color: var(--color-text-primary);
+}
+
+.success {
+  background: rgba(68, 215, 182, 0.1);
+  border-color: rgba(68, 215, 182, 0.4);
+  color: var(--color-success);
+}
+
+.danger {
+  background: rgba(255, 85, 115, 0.1);
+  border-color: rgba(255, 85, 115, 0.4);
+  color: var(--color-danger);
+}
+
+.close {
+  border: none;
+  background: transparent;
+  color: inherit;
+  font-size: 1.2rem;
+  cursor: pointer;
+  line-height: 1;
+}
